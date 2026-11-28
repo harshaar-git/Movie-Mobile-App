@@ -5,12 +5,8 @@
     "source.sortMembers": "explicit"
   },
   // Tailwind CSS / NativeWind IntelliSense
-  "tailwindCSS.classAttributes": [
-    "class",
-    "className",
-    "ngClass",
-    ".*"
-  ],
+  "tailwindCSS.classAttributes": ["class", "className", "ngClass", ".*"],
+  "cSpell.words": ["nativewind", "expo", "onboarding", "tailwindcss"],
   "tailwindCSS.emmetCompletions": true,
   "editor.quickSuggestions": {
     "strings": "on"
